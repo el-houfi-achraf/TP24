@@ -1,4 +1,4 @@
-# TP 24 : Conteneurisation Spring Angular
+# Conteneurisation Spring Angular
 
 ## 📋 Description
 
